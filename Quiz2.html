@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ur">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pharmacy Admin Dashboard</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="quiz2.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="logo">
+          <div class="mark" aria-hidden="true"></div>
+          <div>
+            <strong>PharmaAdmin</strong>
+            <div class="muted">Dashboard</div>
+          </div>
+        </div>
+
+        <nav>
+          <a href="/overview" class="active" aria-current="page">Overview</a>
+          <a href="/inventory">Inventory</a>
+          <a href="/orders">Orders</a>
+          <a href="/suppliers">Suppliers</a>
+          <a href="/reports">Reports</a>
+          <a href="/settings">Settings</a>
+        </nav>
+      </aside>
+
+      <main class="content" role="main">
+        <h1>Overview</h1>
+        <p class="muted">
+          Yahan dashboard ka main content hoga. Sidebar navigation me
+          <code>class="active"</code> laga kar current page highlight kiya jata
+          hai.
+        </p>
+
+        <section class="cards">
+          <div class="card">
+            <h3>Total Sales</h3>
+            <div class="value">Rs 1,250,000</div>
+          </div>
+
+          <div class="card">
+            <h3>Low Stock Items</h3>
+            <div class="value danger">12</div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

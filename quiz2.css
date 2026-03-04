@@ -1,0 +1,124 @@
+:root {
+  --bg: #f8fafc;
+  --sidebar-bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --brand: #2563eb;
+  --gap: 1rem;
+}
+
+/* Layout */
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(12rem, 22%) 1fr;
+  gap: var(--gap);
+  background: var(--bg);
+  padding: calc(var(--gap) * 1.2);
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial;
+  color: var(--text);
+}
+
+@media (max-width: 700px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Sidebar */
+.sidebar {
+  background: var(--sidebar-bg);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: calc(100vh - 2.5rem);
+  overflow: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo .mark {
+  width: 36px;
+  height: 36px;
+  background: var(--brand);
+  border-radius: 6px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Default Sidebar Links (Grey) */
+.sidebar nav a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--muted);
+  padding: 0.5rem 0.6rem;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+/* Hover (non-active only) */
+.sidebar nav a:not(.active):hover {
+  background: #f1f5f9;
+  color: #374151;
+}
+
+/* Active Link (Blue) */
+.sidebar nav a.active {
+  color: var(--brand);
+  background: rgba(37, 99, 235, 0.08);
+  font-weight: 600;
+}
+
+/* Main Content */
+.content {
+  background-color: rgb(199, 200, 252);
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  min-height: 60vh;
+}
+
+/* Cards Section */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.value {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.value.danger {
+  color: red;
+}
